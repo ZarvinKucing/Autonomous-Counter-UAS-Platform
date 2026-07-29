@@ -203,7 +203,7 @@ This repository is intended for engineering research, software development, embe
 
 # Author
 
-**Zarvin Kornelia**
+**Zarvin H**
 
 Computer Engineering Graduate
 
